@@ -1,41 +1,41 @@
 {
-  "build_id": "20261205T122613Z-954178da-47518992024-1",
-  "generated_at_utc": "2026-12-05T12:26:13Z",
+  "build_id": "20261205T193738Z-016d396f-47560152781-1",
+  "generated_at_utc": "2026-12-05T19:37:38Z",
   "generated_date_madrid": "2026-12-05",
-  "git_sha": "954178da920875bdc90eaa6a10cdf0d1a951221a",
-  "github_run_id": "47518992024",
+  "git_sha": "016d396f90da12bf0e267ae9de2a1f9157dfda42",
+  "github_run_id": "47560152781",
   "github_run_attempt": "1",
   "aemet": {
-    "issue_date": "2026-12-04",
+    "issue_date": "2026-12-05",
     "valid_min": "2026-12-05",
-    "valid_max": "2026-12-11",
-    "n_layers": 14,
+    "valid_max": "2026-12-12",
+    "n_layers": 16,
     "style_sources": "AEMET GeoTIFF ESCALA (GDAL)"
   },
   "firms": {
-    "n_detections": 183,
-    "last_observation_utc": "2026-12-05T02:21:00Z",
+    "n_detections": 209,
+    "last_observation_utc": "2026-12-05T13:44:00Z",
     "download_status": "fresh"
   },
   "effis": {
-    "generated_at": "2026-12-05T12:26:12+0000",
+    "generated_at": "2026-12-05T19:37:36+0000",
     "n_features": 360
   },
   "runtime": {
-    "root": "assets/runtime/20261205T122613Z-954178da-47518992024-1",
+    "root": "assets/runtime/20261205T193738Z-016d396f-47560152781-1",
     "paths": {
-      "aemet_layers": "assets/runtime/20261205T122613Z-954178da-47518992024-1/aemet-layers.json",
-      "firms_geojson": "assets/runtime/20261205T122613Z-954178da-47518992024-1/firms-active-fires.geojson",
-      "firms_status": "assets/runtime/20261205T122613Z-954178da-47518992024-1/firms-status.json",
-      "alerts_geojson": "assets/runtime/20261205T122613Z-954178da-47518992024-1/operational-alerts.geojson",
-      "territorial_summary": "assets/runtime/20261205T122613Z-954178da-47518992024-1/territorial-summary.json"
+      "aemet_layers": "assets/runtime/20261205T193738Z-016d396f-47560152781-1/aemet-layers.json",
+      "firms_geojson": "assets/runtime/20261205T193738Z-016d396f-47560152781-1/firms-active-fires.geojson",
+      "firms_status": "assets/runtime/20261205T193738Z-016d396f-47560152781-1/firms-status.json",
+      "alerts_geojson": "assets/runtime/20261205T193738Z-016d396f-47560152781-1/operational-alerts.geojson",
+      "territorial_summary": "assets/runtime/20261205T193738Z-016d396f-47560152781-1/territorial-summary.json"
     },
     "sha256": {
-      "aemet_layers": "fb490562fe427174777048e8b63dab68a70825e5fa8da96f860bb40e94f672a1",
-      "firms_geojson": "2ca26512f2accd765ae6ee9dde08c06207bcc4cf20d3acfb021e39dea29e7a3e",
-      "firms_status": "01b1beddb0e48cf0e1474af7796b230c8f2a6a48986482c02253bec7c075db71",
-      "alerts_geojson": "1b9b1d23d33a3048731bf7fa611c9af3bf2d135b9e6b27054c72ad025ea97f08",
-      "territorial_summary": "a76b48db9f0e2a5605288f5e3d2958c2388b06cccb56ad8df786dbc151ff173c"
+      "aemet_layers": "e016b2601f31734b928b3cbc18c403c3227d3592fbec258725671ac10ab18496",
+      "firms_geojson": "59efd786d5fbd9667d46037dc3665007e24ce40013cbeaf4d0c87e801eb1c4fa",
+      "firms_status": "564ee2e640147ac914c56fa0bc917cd43ad8d2a9cdffd61894e48476710c80df",
+      "alerts_geojson": "7456e76fe3486ea780d3f259edc491966267cefc18f2a609781ec441ca2dfafa",
+      "territorial_summary": "aab009353a03a2d19009e5924619d24b334fc1bfede0bc64efc8ce041e72dd94"
     }
   }
 }
