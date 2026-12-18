@@ -16,7 +16,7 @@
         "n_ultimas_24h": 5,
         "frp_total_mw": 9.8,
         "frp_max_mw": 2.6,
-        "edad_min_h": 8.3,
+        "edad_min_h": 14.3,
         "ultima_deteccion_utc": "2026-12-18 01:38:00",
         "sensores": "VIIRS_NOAA20_NRT",
         "satellites": "N20",
@@ -39,7 +39,7 @@
         "n_ultimas_24h": 3,
         "frp_total_mw": 6.7,
         "frp_max_mw": 1.9,
-        "edad_min_h": 8.4,
+        "edad_min_h": 14.4,
         "ultima_deteccion_utc": "2026-12-18 01:36:00",
         "sensores": "VIIRS_NOAA20_NRT",
         "satellites": "N20",
@@ -62,7 +62,7 @@
         "n_ultimas_24h": 3,
         "frp_total_mw": 6.6,
         "frp_max_mw": 1.6,
-        "edad_min_h": 8.3,
+        "edad_min_h": 14.3,
         "ultima_deteccion_utc": "2026-12-18 01:38:00",
         "sensores": "VIIRS_NOAA20_NRT",
         "satellites": "N20",
@@ -85,7 +85,7 @@
         "n_ultimas_24h": 3,
         "frp_total_mw": 6.1,
         "frp_max_mw": 1.6,
-        "edad_min_h": 8.3,
+        "edad_min_h": 14.3,
         "ultima_deteccion_utc": "2026-12-18 01:38:00",
         "sensores": "VIIRS_NOAA20_NRT",
         "satellites": "N20",
@@ -108,7 +108,7 @@
         "n_ultimas_24h": 3,
         "frp_total_mw": 6.3,
         "frp_max_mw": 2.8,
-        "edad_min_h": 8.4,
+        "edad_min_h": 14.4,
         "ultima_deteccion_utc": "2026-12-18 01:36:00",
         "sensores": "VIIRS_NOAA20_NRT",
         "satellites": "N20",
@@ -120,23 +120,46 @@
       "type": "Feature",
       "geometry": {
         "type": "Point",
-        "coordinates": [-0.5172, 28.2005]
+        "coordinates": [2.8782, 36.5974]
       },
       "properties": {
         "cluster_id": "ALERT-20261218-006",
         "alerta_operativa": "media",
-        "score": 12.3,
-        "n_focos": 4,
-        "n_ultimas_6h": 0,
-        "n_ultimas_24h": 2,
-        "frp_total_mw": 7.4,
-        "frp_max_mw": 3.1,
-        "edad_min_h": 8.3,
-        "ultima_deteccion_utc": "2026-12-18 01:38:00",
+        "score": 12,
+        "n_focos": 2,
+        "n_ultimas_6h": 1,
+        "n_ultimas_24h": 1,
+        "frp_total_mw": 3.4,
+        "frp_max_mw": 2.5,
+        "edad_min_h": 3,
+        "ultima_deteccion_utc": "2026-12-18 12:55:00",
         "sensores": "VIIRS_NOAA20_NRT",
         "satellites": "N20",
         "instruments": "VIIRS",
-        "popup_label": "<strong>ALERT-20261218-006<\/strong><br>Nivel: media<br>Focos: 4<br>Últimas 6 h: 0<br>FRP total: 7.4 MW<br>Última detección UTC: 2026-12-18 01:38:00"
+        "popup_label": "<strong>ALERT-20261218-006<\/strong><br>Nivel: media<br>Focos: 2<br>Últimas 6 h: 1<br>FRP total: 3.4 MW<br>Última detección UTC: 2026-12-18 12:55:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [3.2707, 36.801]
+      },
+      "properties": {
+        "cluster_id": "ALERT-20261218-007",
+        "alerta_operativa": "media",
+        "score": 11.9,
+        "n_focos": 1,
+        "n_ultimas_6h": 1,
+        "n_ultimas_24h": 1,
+        "frp_total_mw": 6.1,
+        "frp_max_mw": 6.1,
+        "edad_min_h": 3,
+        "ultima_deteccion_utc": "2026-12-18 12:55:00",
+        "sensores": "VIIRS_NOAA20_NRT",
+        "satellites": "N20",
+        "instruments": "VIIRS",
+        "popup_label": "<strong>ALERT-20261218-007<\/strong><br>Nivel: media<br>Focos: 1<br>Últimas 6 h: 1<br>FRP total: 6.1 MW<br>Última detección UTC: 2026-12-18 12:55:00"
       }
     },
     {
@@ -146,7 +169,7 @@
         "coordinates": [-9.4082, 30.2152]
       },
       "properties": {
-        "cluster_id": "ALERT-20261218-007",
+        "cluster_id": "ALERT-20261218-008",
         "alerta_operativa": "media",
         "score": 11.6,
         "n_focos": 3,
@@ -154,35 +177,81 @@
         "n_ultimas_24h": 3,
         "frp_total_mw": 2.7,
         "frp_max_mw": 0.9,
-        "edad_min_h": 6.7,
+        "edad_min_h": 12.6,
         "ultima_deteccion_utc": "2026-12-18 03:19:00",
         "sensores": "VIIRS_NOAA20_NRT",
         "satellites": "N20",
         "instruments": "VIIRS",
-        "popup_label": "<strong>ALERT-20261218-007<\/strong><br>Nivel: media<br>Focos: 3<br>Últimas 6 h: 0<br>FRP total: 2.7 MW<br>Última detección UTC: 2026-12-18 03:19:00"
+        "popup_label": "<strong>ALERT-20261218-008<\/strong><br>Nivel: media<br>Focos: 3<br>Últimas 6 h: 0<br>FRP total: 2.7 MW<br>Última detección UTC: 2026-12-18 03:19:00"
       }
     },
     {
       "type": "Feature",
       "geometry": {
         "type": "Point",
-        "coordinates": [2.3962, 36.4925]
+        "coordinates": [4.3617, 36.2287]
       },
       "properties": {
-        "cluster_id": "ALERT-20261218-008",
+        "cluster_id": "ALERT-20261218-009",
         "alerta_operativa": "media",
-        "score": 11.1,
-        "n_focos": 3,
-        "n_ultimas_6h": 0,
-        "n_ultimas_24h": 2,
-        "frp_total_mw": 6.6,
-        "frp_max_mw": 5.3,
-        "edad_min_h": 8.4,
-        "ultima_deteccion_utc": "2026-12-18 01:36:00",
+        "score": 10.8,
+        "n_focos": 1,
+        "n_ultimas_6h": 1,
+        "n_ultimas_24h": 1,
+        "frp_total_mw": 3.1,
+        "frp_max_mw": 3.1,
+        "edad_min_h": 3,
+        "ultima_deteccion_utc": "2026-12-18 12:55:00",
         "sensores": "VIIRS_NOAA20_NRT",
         "satellites": "N20",
         "instruments": "VIIRS",
-        "popup_label": "<strong>ALERT-20261218-008<\/strong><br>Nivel: media<br>Focos: 3<br>Últimas 6 h: 0<br>FRP total: 6.6 MW<br>Última detección UTC: 2026-12-18 01:36:00"
+        "popup_label": "<strong>ALERT-20261218-009<\/strong><br>Nivel: media<br>Focos: 1<br>Últimas 6 h: 1<br>FRP total: 3.1 MW<br>Última detección UTC: 2026-12-18 12:55:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-1.1361, 35.4449]
+      },
+      "properties": {
+        "cluster_id": "ALERT-20261218-010",
+        "alerta_operativa": "media",
+        "score": 10.1,
+        "n_focos": 1,
+        "n_ultimas_6h": 1,
+        "n_ultimas_24h": 1,
+        "frp_total_mw": 1.8,
+        "frp_max_mw": 1.8,
+        "edad_min_h": 3,
+        "ultima_deteccion_utc": "2026-12-18 12:55:00",
+        "sensores": "VIIRS_NOAA20_NRT",
+        "satellites": "N20",
+        "instruments": "VIIRS",
+        "popup_label": "<strong>ALERT-20261218-010<\/strong><br>Nivel: media<br>Focos: 1<br>Últimas 6 h: 1<br>FRP total: 1.8 MW<br>Última detección UTC: 2026-12-18 12:55:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-0.2356, 35.8063]
+      },
+      "properties": {
+        "cluster_id": "ALERT-20261218-011",
+        "alerta_operativa": "media",
+        "score": 10.1,
+        "n_focos": 1,
+        "n_ultimas_6h": 1,
+        "n_ultimas_24h": 1,
+        "frp_total_mw": 1.8,
+        "frp_max_mw": 1.8,
+        "edad_min_h": 3,
+        "ultima_deteccion_utc": "2026-12-18 12:55:00",
+        "sensores": "VIIRS_NOAA20_NRT",
+        "satellites": "N20",
+        "instruments": "VIIRS",
+        "popup_label": "<strong>ALERT-20261218-011<\/strong><br>Nivel: media<br>Focos: 1<br>Últimas 6 h: 1<br>FRP total: 1.8 MW<br>Última detección UTC: 2026-12-18 12:55:00"
       }
     },
     {
@@ -192,7 +261,7 @@
         "coordinates": [1.2265, 41.1815]
       },
       "properties": {
-        "cluster_id": "ALERT-20261218-009",
+        "cluster_id": "ALERT-20261218-012",
         "alerta_operativa": "media",
         "score": 9.4,
         "n_focos": 2,
@@ -200,12 +269,12 @@
         "n_ultimas_24h": 2,
         "frp_total_mw": 4.5,
         "frp_max_mw": 2.5,
-        "edad_min_h": 8.4,
+        "edad_min_h": 14.4,
         "ultima_deteccion_utc": "2026-12-18 01:36:00",
         "sensores": "VIIRS_NOAA20_NRT",
         "satellites": "N20",
         "instruments": "VIIRS",
-        "popup_label": "<strong>ALERT-20261218-009<\/strong><br>Nivel: media<br>Focos: 2<br>Últimas 6 h: 0<br>FRP total: 4.5 MW<br>Última detección UTC: 2026-12-18 01:36:00"
+        "popup_label": "<strong>ALERT-20261218-012<\/strong><br>Nivel: media<br>Focos: 2<br>Últimas 6 h: 0<br>FRP total: 4.5 MW<br>Última detección UTC: 2026-12-18 01:36:00"
       }
     },
     {
@@ -215,7 +284,7 @@
         "coordinates": [-4.928, 37.662]
       },
       "properties": {
-        "cluster_id": "ALERT-20261218-010",
+        "cluster_id": "ALERT-20261218-013",
         "alerta_operativa": "media",
         "score": 7.5,
         "n_focos": 2,
@@ -223,35 +292,58 @@
         "n_ultimas_24h": 2,
         "frp_total_mw": 1.1,
         "frp_max_mw": 0.6,
-        "edad_min_h": 8.4,
+        "edad_min_h": 14.4,
         "ultima_deteccion_utc": "2026-12-18 01:36:00",
         "sensores": "VIIRS_NOAA20_NRT",
         "satellites": "N20",
         "instruments": "VIIRS",
-        "popup_label": "<strong>ALERT-20261218-010<\/strong><br>Nivel: media<br>Focos: 2<br>Últimas 6 h: 0<br>FRP total: 1.1 MW<br>Última detección UTC: 2026-12-18 01:36:00"
+        "popup_label": "<strong>ALERT-20261218-013<\/strong><br>Nivel: media<br>Focos: 2<br>Últimas 6 h: 0<br>FRP total: 1.1 MW<br>Última detección UTC: 2026-12-18 01:36:00"
       }
     },
     {
       "type": "Feature",
       "geometry": {
         "type": "Point",
-        "coordinates": [-2.3072, 37.0935]
+        "coordinates": [-0.5172, 28.2005]
       },
       "properties": {
-        "cluster_id": "ALERT-20261218-011",
+        "cluster_id": "ALERT-20261218-014",
         "alerta_operativa": "seguimiento",
-        "score": 8.1,
-        "n_focos": 1,
+        "score": 10.3,
+        "n_focos": 4,
         "n_ultimas_6h": 0,
         "n_ultimas_24h": 1,
-        "frp_total_mw": 11.9,
-        "frp_max_mw": 11.9,
-        "edad_min_h": 20.7,
-        "ultima_deteccion_utc": "2026-12-17 13:16:00",
+        "frp_total_mw": 7.4,
+        "frp_max_mw": 3.1,
+        "edad_min_h": 14.3,
+        "ultima_deteccion_utc": "2026-12-18 01:38:00",
         "sensores": "VIIRS_NOAA20_NRT",
         "satellites": "N20",
         "instruments": "VIIRS",
-        "popup_label": "<strong>ALERT-20261218-011<\/strong><br>Nivel: seguimiento<br>Focos: 1<br>Últimas 6 h: 0<br>FRP total: 11.9 MW<br>Última detección UTC: 2026-12-17 13:16:00"
+        "popup_label": "<strong>ALERT-20261218-014<\/strong><br>Nivel: seguimiento<br>Focos: 4<br>Últimas 6 h: 0<br>FRP total: 7.4 MW<br>Última detección UTC: 2026-12-18 01:38:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [2.3962, 36.4925]
+      },
+      "properties": {
+        "cluster_id": "ALERT-20261218-015",
+        "alerta_operativa": "seguimiento",
+        "score": 9.1,
+        "n_focos": 3,
+        "n_ultimas_6h": 0,
+        "n_ultimas_24h": 1,
+        "frp_total_mw": 6.6,
+        "frp_max_mw": 5.3,
+        "edad_min_h": 14.4,
+        "ultima_deteccion_utc": "2026-12-18 01:36:00",
+        "sensores": "VIIRS_NOAA20_NRT",
+        "satellites": "N20",
+        "instruments": "VIIRS",
+        "popup_label": "<strong>ALERT-20261218-015<\/strong><br>Nivel: seguimiento<br>Focos: 3<br>Últimas 6 h: 0<br>FRP total: 6.6 MW<br>Última detección UTC: 2026-12-18 01:36:00"
       }
     },
     {
@@ -261,7 +353,7 @@
         "coordinates": [1.2412, 36.1295]
       },
       "properties": {
-        "cluster_id": "ALERT-20261218-012",
+        "cluster_id": "ALERT-20261218-016",
         "alerta_operativa": "seguimiento",
         "score": 8,
         "n_focos": 3,
@@ -269,12 +361,12 @@
         "n_ultimas_24h": 1,
         "frp_total_mw": 3.5,
         "frp_max_mw": 1.2,
-        "edad_min_h": 8.4,
+        "edad_min_h": 14.4,
         "ultima_deteccion_utc": "2026-12-18 01:36:00",
         "sensores": "VIIRS_NOAA20_NRT",
         "satellites": "N20",
         "instruments": "VIIRS",
-        "popup_label": "<strong>ALERT-20261218-012<\/strong><br>Nivel: seguimiento<br>Focos: 3<br>Últimas 6 h: 0<br>FRP total: 3.5 MW<br>Última detección UTC: 2026-12-18 01:36:00"
+        "popup_label": "<strong>ALERT-20261218-016<\/strong><br>Nivel: seguimiento<br>Focos: 3<br>Últimas 6 h: 0<br>FRP total: 3.5 MW<br>Última detección UTC: 2026-12-18 01:36:00"
       }
     },
     {
@@ -284,7 +376,7 @@
         "coordinates": [3.1674, 32.5556]
       },
       "properties": {
-        "cluster_id": "ALERT-20261218-013",
+        "cluster_id": "ALERT-20261218-017",
         "alerta_operativa": "seguimiento",
         "score": 7.7,
         "n_focos": 2,
@@ -292,35 +384,12 @@
         "n_ultimas_24h": 1,
         "frp_total_mw": 5.5,
         "frp_max_mw": 3.9,
-        "edad_min_h": 8.3,
+        "edad_min_h": 14.3,
         "ultima_deteccion_utc": "2026-12-18 01:38:00",
         "sensores": "VIIRS_NOAA20_NRT",
         "satellites": "N20",
         "instruments": "VIIRS",
-        "popup_label": "<strong>ALERT-20261218-013<\/strong><br>Nivel: seguimiento<br>Focos: 2<br>Últimas 6 h: 0<br>FRP total: 5.5 MW<br>Última detección UTC: 2026-12-18 01:38:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [-0.0068, 27.5746]
-      },
-      "properties": {
-        "cluster_id": "ALERT-20261218-014",
-        "alerta_operativa": "seguimiento",
-        "score": 7.5,
-        "n_focos": 1,
-        "n_ultimas_6h": 0,
-        "n_ultimas_24h": 1,
-        "frp_total_mw": 8.6,
-        "frp_max_mw": 8.6,
-        "edad_min_h": 20.7,
-        "ultima_deteccion_utc": "2026-12-17 13:14:00",
-        "sensores": "VIIRS_NOAA20_NRT",
-        "satellites": "N20",
-        "instruments": "VIIRS",
-        "popup_label": "<strong>ALERT-20261218-014<\/strong><br>Nivel: seguimiento<br>Focos: 1<br>Últimas 6 h: 0<br>FRP total: 8.6 MW<br>Última detección UTC: 2026-12-17 13:14:00"
+        "popup_label": "<strong>ALERT-20261218-017<\/strong><br>Nivel: seguimiento<br>Focos: 2<br>Últimas 6 h: 0<br>FRP total: 5.5 MW<br>Última detección UTC: 2026-12-18 01:38:00"
       }
     },
     {
@@ -330,7 +399,7 @@
         "coordinates": [4.4458, 35.8787]
       },
       "properties": {
-        "cluster_id": "ALERT-20261218-015",
+        "cluster_id": "ALERT-20261218-018",
         "alerta_operativa": "seguimiento",
         "score": 6.9,
         "n_focos": 2,
@@ -338,12 +407,12 @@
         "n_ultimas_24h": 1,
         "frp_total_mw": 3.3,
         "frp_max_mw": 1.9,
-        "edad_min_h": 8.4,
+        "edad_min_h": 14.4,
         "ultima_deteccion_utc": "2026-12-18 01:36:00",
         "sensores": "VIIRS_NOAA20_NRT",
         "satellites": "N20",
         "instruments": "VIIRS",
-        "popup_label": "<strong>ALERT-20261218-015<\/strong><br>Nivel: seguimiento<br>Focos: 2<br>Últimas 6 h: 0<br>FRP total: 3.3 MW<br>Última detección UTC: 2026-12-18 01:36:00"
+        "popup_label": "<strong>ALERT-20261218-018<\/strong><br>Nivel: seguimiento<br>Focos: 2<br>Últimas 6 h: 0<br>FRP total: 3.3 MW<br>Última detección UTC: 2026-12-18 01:36:00"
       }
     },
     {
@@ -353,7 +422,7 @@
         "coordinates": [3.9853, 32.2777]
       },
       "properties": {
-        "cluster_id": "ALERT-20261218-016",
+        "cluster_id": "ALERT-20261218-019",
         "alerta_operativa": "seguimiento",
         "score": 6.8,
         "n_focos": 2,
@@ -361,35 +430,12 @@
         "n_ultimas_24h": 1,
         "frp_total_mw": 3.1,
         "frp_max_mw": 2.1,
-        "edad_min_h": 8.3,
+        "edad_min_h": 14.3,
         "ultima_deteccion_utc": "2026-12-18 01:38:00",
         "sensores": "VIIRS_NOAA20_NRT",
         "satellites": "N20",
         "instruments": "VIIRS",
-        "popup_label": "<strong>ALERT-20261218-016<\/strong><br>Nivel: seguimiento<br>Focos: 2<br>Últimas 6 h: 0<br>FRP total: 3.1 MW<br>Última detección UTC: 2026-12-18 01:38:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [-0.0275, 27.1056]
-      },
-      "properties": {
-        "cluster_id": "ALERT-20261218-017",
-        "alerta_operativa": "seguimiento",
-        "score": 6.3,
-        "n_focos": 1,
-        "n_ultimas_6h": 0,
-        "n_ultimas_24h": 1,
-        "frp_total_mw": 4.3,
-        "frp_max_mw": 4.3,
-        "edad_min_h": 20.7,
-        "ultima_deteccion_utc": "2026-12-17 13:14:00",
-        "sensores": "VIIRS_NOAA20_NRT",
-        "satellites": "N20",
-        "instruments": "VIIRS",
-        "popup_label": "<strong>ALERT-20261218-017<\/strong><br>Nivel: seguimiento<br>Focos: 1<br>Últimas 6 h: 0<br>FRP total: 4.3 MW<br>Última detección UTC: 2026-12-17 13:14:00"
+        "popup_label": "<strong>ALERT-20261218-019<\/strong><br>Nivel: seguimiento<br>Focos: 2<br>Últimas 6 h: 0<br>FRP total: 3.1 MW<br>Última detección UTC: 2026-12-18 01:38:00"
       }
     },
     {
@@ -399,7 +445,7 @@
         "coordinates": [2.0573, 34.438]
       },
       "properties": {
-        "cluster_id": "ALERT-20261218-018",
+        "cluster_id": "ALERT-20261218-020",
         "alerta_operativa": "seguimiento",
         "score": 6.1,
         "n_focos": 2,
@@ -407,12 +453,12 @@
         "n_ultimas_24h": 1,
         "frp_total_mw": 1.8,
         "frp_max_mw": 1.1,
-        "edad_min_h": 8.3,
+        "edad_min_h": 14.3,
         "ultima_deteccion_utc": "2026-12-18 01:38:00",
         "sensores": "VIIRS_NOAA20_NRT",
         "satellites": "N20",
         "instruments": "VIIRS",
-        "popup_label": "<strong>ALERT-20261218-018<\/strong><br>Nivel: seguimiento<br>Focos: 2<br>Últimas 6 h: 0<br>FRP total: 1.8 MW<br>Última detección UTC: 2026-12-18 01:38:00"
+        "popup_label": "<strong>ALERT-20261218-020<\/strong><br>Nivel: seguimiento<br>Focos: 2<br>Últimas 6 h: 0<br>FRP total: 1.8 MW<br>Última detección UTC: 2026-12-18 01:38:00"
       }
     },
     {
@@ -422,7 +468,7 @@
         "coordinates": [3.7483, 36.1797]
       },
       "properties": {
-        "cluster_id": "ALERT-20261218-019",
+        "cluster_id": "ALERT-20261218-021",
         "alerta_operativa": "seguimiento",
         "score": 6.1,
         "n_focos": 2,
@@ -430,35 +476,12 @@
         "n_ultimas_24h": 1,
         "frp_total_mw": 1.8,
         "frp_max_mw": 1,
-        "edad_min_h": 8.4,
+        "edad_min_h": 14.4,
         "ultima_deteccion_utc": "2026-12-18 01:36:00",
         "sensores": "VIIRS_NOAA20_NRT",
         "satellites": "N20",
         "instruments": "VIIRS",
-        "popup_label": "<strong>ALERT-20261218-019<\/strong><br>Nivel: seguimiento<br>Focos: 2<br>Últimas 6 h: 0<br>FRP total: 1.8 MW<br>Última detección UTC: 2026-12-18 01:36:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [2.7526, 30.4163]
-      },
-      "properties": {
-        "cluster_id": "ALERT-20261218-020",
-        "alerta_operativa": "seguimiento",
-        "score": 6,
-        "n_focos": 1,
-        "n_ultimas_6h": 0,
-        "n_ultimas_24h": 1,
-        "frp_total_mw": 3.4,
-        "frp_max_mw": 3.4,
-        "edad_min_h": 20.7,
-        "ultima_deteccion_utc": "2026-12-17 13:14:00",
-        "sensores": "VIIRS_NOAA20_NRT",
-        "satellites": "N20",
-        "instruments": "VIIRS",
-        "popup_label": "<strong>ALERT-20261218-020<\/strong><br>Nivel: seguimiento<br>Focos: 1<br>Últimas 6 h: 0<br>FRP total: 3.4 MW<br>Última detección UTC: 2026-12-17 13:14:00"
+        "popup_label": "<strong>ALERT-20261218-021<\/strong><br>Nivel: seguimiento<br>Focos: 2<br>Últimas 6 h: 0<br>FRP total: 1.8 MW<br>Última detección UTC: 2026-12-18 01:36:00"
       }
     },
     {
@@ -468,7 +491,7 @@
         "coordinates": [4.4768, 35.7096]
       },
       "properties": {
-        "cluster_id": "ALERT-20261218-021",
+        "cluster_id": "ALERT-20261218-022",
         "alerta_operativa": "seguimiento",
         "score": 5.8,
         "n_focos": 2,
@@ -476,12 +499,12 @@
         "n_ultimas_24h": 1,
         "frp_total_mw": 1.5,
         "frp_max_mw": 0.8,
-        "edad_min_h": 8.4,
+        "edad_min_h": 14.4,
         "ultima_deteccion_utc": "2026-12-18 01:36:00",
         "sensores": "VIIRS_NOAA20_NRT",
         "satellites": "N20",
         "instruments": "VIIRS",
-        "popup_label": "<strong>ALERT-20261218-021<\/strong><br>Nivel: seguimiento<br>Focos: 2<br>Últimas 6 h: 0<br>FRP total: 1.5 MW<br>Última detección UTC: 2026-12-18 01:36:00"
+        "popup_label": "<strong>ALERT-20261218-022<\/strong><br>Nivel: seguimiento<br>Focos: 2<br>Últimas 6 h: 0<br>FRP total: 1.5 MW<br>Última detección UTC: 2026-12-18 01:36:00"
       }
     },
     {
@@ -491,7 +514,7 @@
         "coordinates": [4.005, 32.4035]
       },
       "properties": {
-        "cluster_id": "ALERT-20261218-022",
+        "cluster_id": "ALERT-20261218-023",
         "alerta_operativa": "seguimiento",
         "score": 5.8,
         "n_focos": 2,
@@ -499,12 +522,12 @@
         "n_ultimas_24h": 1,
         "frp_total_mw": 1.4,
         "frp_max_mw": 0.7,
-        "edad_min_h": 8.3,
+        "edad_min_h": 14.3,
         "ultima_deteccion_utc": "2026-12-18 01:38:00",
         "sensores": "VIIRS_NOAA20_NRT",
         "satellites": "N20",
         "instruments": "VIIRS",
-        "popup_label": "<strong>ALERT-20261218-022<\/strong><br>Nivel: seguimiento<br>Focos: 2<br>Últimas 6 h: 0<br>FRP total: 1.4 MW<br>Última detección UTC: 2026-12-18 01:38:00"
+        "popup_label": "<strong>ALERT-20261218-023<\/strong><br>Nivel: seguimiento<br>Focos: 2<br>Últimas 6 h: 0<br>FRP total: 1.4 MW<br>Última detección UTC: 2026-12-18 01:38:00"
       }
     },
     {
@@ -514,7 +537,7 @@
         "coordinates": [2.9297, 36.1411]
       },
       "properties": {
-        "cluster_id": "ALERT-20261218-023",
+        "cluster_id": "ALERT-20261218-024",
         "alerta_operativa": "seguimiento",
         "score": 5.7,
         "n_focos": 2,
@@ -522,12 +545,12 @@
         "n_ultimas_24h": 1,
         "frp_total_mw": 1.3,
         "frp_max_mw": 0.8,
-        "edad_min_h": 8.4,
+        "edad_min_h": 14.4,
         "ultima_deteccion_utc": "2026-12-18 01:36:00",
         "sensores": "VIIRS_NOAA20_NRT",
         "satellites": "N20",
         "instruments": "VIIRS",
-        "popup_label": "<strong>ALERT-20261218-023<\/strong><br>Nivel: seguimiento<br>Focos: 2<br>Últimas 6 h: 0<br>FRP total: 1.3 MW<br>Última detección UTC: 2026-12-18 01:36:00"
+        "popup_label": "<strong>ALERT-20261218-024<\/strong><br>Nivel: seguimiento<br>Focos: 2<br>Últimas 6 h: 0<br>FRP total: 1.3 MW<br>Última detección UTC: 2026-12-18 01:36:00"
       }
     },
     {
@@ -537,7 +560,7 @@
         "coordinates": [-5.4207, 35.545]
       },
       "properties": {
-        "cluster_id": "ALERT-20261218-024",
+        "cluster_id": "ALERT-20261218-025",
         "alerta_operativa": "seguimiento",
         "score": 5.3,
         "n_focos": 1,
@@ -545,12 +568,12 @@
         "n_ultimas_24h": 1,
         "frp_total_mw": 2.1,
         "frp_max_mw": 2.1,
-        "edad_min_h": 6.7,
+        "edad_min_h": 12.6,
         "ultima_deteccion_utc": "2026-12-18 03:19:00",
         "sensores": "VIIRS_NOAA20_NRT",
         "satellites": "N20",
         "instruments": "VIIRS",
-        "popup_label": "<strong>ALERT-20261218-024<\/strong><br>Nivel: seguimiento<br>Focos: 1<br>Últimas 6 h: 0<br>FRP total: 2.1 MW<br>Última detección UTC: 2026-12-18 03:19:00"
+        "popup_label": "<strong>ALERT-20261218-025<\/strong><br>Nivel: seguimiento<br>Focos: 1<br>Últimas 6 h: 0<br>FRP total: 2.1 MW<br>Última detección UTC: 2026-12-18 03:19:00"
       }
     },
     {
@@ -560,7 +583,7 @@
         "coordinates": [1.9806, 41.455]
       },
       "properties": {
-        "cluster_id": "ALERT-20261218-025",
+        "cluster_id": "ALERT-20261218-026",
         "alerta_operativa": "seguimiento",
         "score": 4.6,
         "n_focos": 1,
@@ -568,12 +591,12 @@
         "n_ultimas_24h": 1,
         "frp_total_mw": 1.2,
         "frp_max_mw": 1.2,
-        "edad_min_h": 8.4,
+        "edad_min_h": 14.4,
         "ultima_deteccion_utc": "2026-12-18 01:34:00",
         "sensores": "VIIRS_NOAA20_NRT",
         "satellites": "N20",
         "instruments": "VIIRS",
-        "popup_label": "<strong>ALERT-20261218-025<\/strong><br>Nivel: seguimiento<br>Focos: 1<br>Últimas 6 h: 0<br>FRP total: 1.2 MW<br>Última detección UTC: 2026-12-18 01:34:00"
+        "popup_label": "<strong>ALERT-20261218-026<\/strong><br>Nivel: seguimiento<br>Focos: 1<br>Últimas 6 h: 0<br>FRP total: 1.2 MW<br>Última detección UTC: 2026-12-18 01:34:00"
       }
     },
     {
@@ -583,7 +606,7 @@
         "coordinates": [-5.831, 43.5393]
       },
       "properties": {
-        "cluster_id": "ALERT-20261218-026",
+        "cluster_id": "ALERT-20261218-027",
         "alerta_operativa": "informativa",
         "score": 7.2,
         "n_focos": 2,
@@ -591,12 +614,104 @@
         "n_ultimas_24h": 0,
         "frp_total_mw": 12.6,
         "frp_max_mw": 7.7,
-        "edad_min_h": 32.1,
+        "edad_min_h": 38.1,
         "ultima_deteccion_utc": "2026-12-17 01:53:00",
         "sensores": "VIIRS_NOAA20_NRT",
         "satellites": "N20",
         "instruments": "VIIRS",
-        "popup_label": "<strong>ALERT-20261218-026<\/strong><br>Nivel: informativa<br>Focos: 2<br>Últimas 6 h: 0<br>FRP total: 12.6 MW<br>Última detección UTC: 2026-12-17 01:53:00"
+        "popup_label": "<strong>ALERT-20261218-027<\/strong><br>Nivel: informativa<br>Focos: 2<br>Últimas 6 h: 0<br>FRP total: 12.6 MW<br>Última detección UTC: 2026-12-17 01:53:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-2.3072, 37.0935]
+      },
+      "properties": {
+        "cluster_id": "ALERT-20261218-028",
+        "alerta_operativa": "informativa",
+        "score": 6.1,
+        "n_focos": 1,
+        "n_ultimas_6h": 0,
+        "n_ultimas_24h": 0,
+        "frp_total_mw": 11.9,
+        "frp_max_mw": 11.9,
+        "edad_min_h": 26.7,
+        "ultima_deteccion_utc": "2026-12-17 13:16:00",
+        "sensores": "VIIRS_NOAA20_NRT",
+        "satellites": "N20",
+        "instruments": "VIIRS",
+        "popup_label": "<strong>ALERT-20261218-028<\/strong><br>Nivel: informativa<br>Focos: 1<br>Últimas 6 h: 0<br>FRP total: 11.9 MW<br>Última detección UTC: 2026-12-17 13:16:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-0.0068, 27.5746]
+      },
+      "properties": {
+        "cluster_id": "ALERT-20261218-029",
+        "alerta_operativa": "informativa",
+        "score": 5.5,
+        "n_focos": 1,
+        "n_ultimas_6h": 0,
+        "n_ultimas_24h": 0,
+        "frp_total_mw": 8.6,
+        "frp_max_mw": 8.6,
+        "edad_min_h": 26.7,
+        "ultima_deteccion_utc": "2026-12-17 13:14:00",
+        "sensores": "VIIRS_NOAA20_NRT",
+        "satellites": "N20",
+        "instruments": "VIIRS",
+        "popup_label": "<strong>ALERT-20261218-029<\/strong><br>Nivel: informativa<br>Focos: 1<br>Últimas 6 h: 0<br>FRP total: 8.6 MW<br>Última detección UTC: 2026-12-17 13:14:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-0.0275, 27.1056]
+      },
+      "properties": {
+        "cluster_id": "ALERT-20261218-030",
+        "alerta_operativa": "informativa",
+        "score": 4.3,
+        "n_focos": 1,
+        "n_ultimas_6h": 0,
+        "n_ultimas_24h": 0,
+        "frp_total_mw": 4.3,
+        "frp_max_mw": 4.3,
+        "edad_min_h": 26.7,
+        "ultima_deteccion_utc": "2026-12-17 13:14:00",
+        "sensores": "VIIRS_NOAA20_NRT",
+        "satellites": "N20",
+        "instruments": "VIIRS",
+        "popup_label": "<strong>ALERT-20261218-030<\/strong><br>Nivel: informativa<br>Focos: 1<br>Últimas 6 h: 0<br>FRP total: 4.3 MW<br>Última detección UTC: 2026-12-17 13:14:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [2.7526, 30.4163]
+      },
+      "properties": {
+        "cluster_id": "ALERT-20261218-031",
+        "alerta_operativa": "informativa",
+        "score": 4,
+        "n_focos": 1,
+        "n_ultimas_6h": 0,
+        "n_ultimas_24h": 0,
+        "frp_total_mw": 3.4,
+        "frp_max_mw": 3.4,
+        "edad_min_h": 26.7,
+        "ultima_deteccion_utc": "2026-12-17 13:14:00",
+        "sensores": "VIIRS_NOAA20_NRT",
+        "satellites": "N20",
+        "instruments": "VIIRS",
+        "popup_label": "<strong>ALERT-20261218-031<\/strong><br>Nivel: informativa<br>Focos: 1<br>Últimas 6 h: 0<br>FRP total: 3.4 MW<br>Última detección UTC: 2026-12-17 13:14:00"
       }
     },
     {
@@ -606,7 +721,7 @@
         "coordinates": [-2.3547, 33.0077]
       },
       "properties": {
-        "cluster_id": "ALERT-20261218-027",
+        "cluster_id": "ALERT-20261218-032",
         "alerta_operativa": "informativa",
         "score": 2.6,
         "n_focos": 1,
@@ -614,12 +729,12 @@
         "n_ultimas_24h": 0,
         "frp_total_mw": 1.2,
         "frp_max_mw": 1.2,
-        "edad_min_h": 32,
+        "edad_min_h": 38,
         "ultima_deteccion_utc": "2026-12-17 01:56:00",
         "sensores": "VIIRS_NOAA20_NRT",
         "satellites": "N20",
         "instruments": "VIIRS",
-        "popup_label": "<strong>ALERT-20261218-027<\/strong><br>Nivel: informativa<br>Focos: 1<br>Últimas 6 h: 0<br>FRP total: 1.2 MW<br>Última detección UTC: 2026-12-17 01:56:00"
+        "popup_label": "<strong>ALERT-20261218-032<\/strong><br>Nivel: informativa<br>Focos: 1<br>Últimas 6 h: 0<br>FRP total: 1.2 MW<br>Última detección UTC: 2026-12-17 01:56:00"
       }
     },
     {
@@ -629,7 +744,7 @@
         "coordinates": [-8.6038, 33.1088]
       },
       "properties": {
-        "cluster_id": "ALERT-20261218-028",
+        "cluster_id": "ALERT-20261218-033",
         "alerta_operativa": "informativa",
         "score": 2.5,
         "n_focos": 1,
@@ -637,12 +752,12 @@
         "n_ultimas_24h": 0,
         "frp_total_mw": 1.1,
         "frp_max_mw": 1.1,
-        "edad_min_h": 32,
+        "edad_min_h": 38,
         "ultima_deteccion_utc": "2026-12-17 01:56:00",
         "sensores": "VIIRS_NOAA20_NRT",
         "satellites": "N20",
         "instruments": "VIIRS",
-        "popup_label": "<strong>ALERT-20261218-028<\/strong><br>Nivel: informativa<br>Focos: 1<br>Últimas 6 h: 0<br>FRP total: 1.1 MW<br>Última detección UTC: 2026-12-17 01:56:00"
+        "popup_label": "<strong>ALERT-20261218-033<\/strong><br>Nivel: informativa<br>Focos: 1<br>Últimas 6 h: 0<br>FRP total: 1.1 MW<br>Última detección UTC: 2026-12-17 01:56:00"
       }
     },
     {
@@ -652,7 +767,7 @@
         "coordinates": [3.3836, 32.957]
       },
       "properties": {
-        "cluster_id": "ALERT-20261218-029",
+        "cluster_id": "ALERT-20261218-034",
         "alerta_operativa": "informativa",
         "score": 2.3,
         "n_focos": 1,
@@ -660,35 +775,12 @@
         "n_ultimas_24h": 0,
         "frp_total_mw": 0.9,
         "frp_max_mw": 0.9,
-        "edad_min_h": 32,
+        "edad_min_h": 38,
         "ultima_deteccion_utc": "2026-12-17 01:56:00",
         "sensores": "VIIRS_NOAA20_NRT",
         "satellites": "N20",
         "instruments": "VIIRS",
-        "popup_label": "<strong>ALERT-20261218-029<\/strong><br>Nivel: informativa<br>Focos: 1<br>Últimas 6 h: 0<br>FRP total: 0.9 MW<br>Última detección UTC: 2026-12-17 01:56:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [2.8763, 36.5973]
-      },
-      "properties": {
-        "cluster_id": "ALERT-20261218-030",
-        "alerta_operativa": "informativa",
-        "score": 2.3,
-        "n_focos": 1,
-        "n_ultimas_6h": 0,
-        "n_ultimas_24h": 0,
-        "frp_total_mw": 0.9,
-        "frp_max_mw": 0.9,
-        "edad_min_h": 32,
-        "ultima_deteccion_utc": "2026-12-17 01:56:00",
-        "sensores": "VIIRS_NOAA20_NRT",
-        "satellites": "N20",
-        "instruments": "VIIRS",
-        "popup_label": "<strong>ALERT-20261218-030<\/strong><br>Nivel: informativa<br>Focos: 1<br>Últimas 6 h: 0<br>FRP total: 0.9 MW<br>Última detección UTC: 2026-12-17 01:56:00"
+        "popup_label": "<strong>ALERT-20261218-034<\/strong><br>Nivel: informativa<br>Focos: 1<br>Últimas 6 h: 0<br>FRP total: 0.9 MW<br>Última detección UTC: 2026-12-17 01:56:00"
       }
     },
     {
@@ -698,7 +790,7 @@
         "coordinates": [0.3297, 34.8]
       },
       "properties": {
-        "cluster_id": "ALERT-20261218-031",
+        "cluster_id": "ALERT-20261218-035",
         "alerta_operativa": "informativa",
         "score": 2.2,
         "n_focos": 1,
@@ -706,12 +798,12 @@
         "n_ultimas_24h": 0,
         "frp_total_mw": 0.8,
         "frp_max_mw": 0.8,
-        "edad_min_h": 32,
+        "edad_min_h": 38,
         "ultima_deteccion_utc": "2026-12-17 01:56:00",
         "sensores": "VIIRS_NOAA20_NRT",
         "satellites": "N20",
         "instruments": "VIIRS",
-        "popup_label": "<strong>ALERT-20261218-031<\/strong><br>Nivel: informativa<br>Focos: 1<br>Últimas 6 h: 0<br>FRP total: 0.8 MW<br>Última detección UTC: 2026-12-17 01:56:00"
+        "popup_label": "<strong>ALERT-20261218-035<\/strong><br>Nivel: informativa<br>Focos: 1<br>Últimas 6 h: 0<br>FRP total: 0.8 MW<br>Última detección UTC: 2026-12-17 01:56:00"
       }
     },
     {
@@ -721,7 +813,7 @@
         "coordinates": [3.6982, 36.7012]
       },
       "properties": {
-        "cluster_id": "ALERT-20261218-032",
+        "cluster_id": "ALERT-20261218-036",
         "alerta_operativa": "informativa",
         "score": 2.1,
         "n_focos": 1,
@@ -729,12 +821,12 @@
         "n_ultimas_24h": 0,
         "frp_total_mw": 0.7,
         "frp_max_mw": 0.7,
-        "edad_min_h": 32,
+        "edad_min_h": 38,
         "ultima_deteccion_utc": "2026-12-17 01:56:00",
         "sensores": "VIIRS_NOAA20_NRT",
         "satellites": "N20",
         "instruments": "VIIRS",
-        "popup_label": "<strong>ALERT-20261218-032<\/strong><br>Nivel: informativa<br>Focos: 1<br>Últimas 6 h: 0<br>FRP total: 0.7 MW<br>Última detección UTC: 2026-12-17 01:56:00"
+        "popup_label": "<strong>ALERT-20261218-036<\/strong><br>Nivel: informativa<br>Focos: 1<br>Últimas 6 h: 0<br>FRP total: 0.7 MW<br>Última detección UTC: 2026-12-17 01:56:00"
       }
     },
     {
@@ -744,7 +836,7 @@
         "coordinates": [-8.438, 43.3452]
       },
       "properties": {
-        "cluster_id": "ALERT-20261218-033",
+        "cluster_id": "ALERT-20261218-037",
         "alerta_operativa": "informativa",
         "score": 1.9,
         "n_focos": 1,
@@ -752,12 +844,12 @@
         "n_ultimas_24h": 0,
         "frp_total_mw": 0.6,
         "frp_max_mw": 0.6,
-        "edad_min_h": 32.1,
+        "edad_min_h": 38.1,
         "ultima_deteccion_utc": "2026-12-17 01:53:00",
         "sensores": "VIIRS_NOAA20_NRT",
         "satellites": "N20",
         "instruments": "VIIRS",
-        "popup_label": "<strong>ALERT-20261218-033<\/strong><br>Nivel: informativa<br>Focos: 1<br>Últimas 6 h: 0<br>FRP total: 0.6 MW<br>Última detección UTC: 2026-12-17 01:53:00"
+        "popup_label": "<strong>ALERT-20261218-037<\/strong><br>Nivel: informativa<br>Focos: 1<br>Últimas 6 h: 0<br>FRP total: 0.6 MW<br>Última detección UTC: 2026-12-17 01:53:00"
       }
     }
   ]
