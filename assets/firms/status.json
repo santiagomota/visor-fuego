@@ -1,10 +1,10 @@
 {
-  "generated_at_utc": "2026-12-20T22:41:05Z",
-  "n_detections": 82,
-  "last_observation_utc": "2026-12-19T14:20:00Z",
-  "download_status": "fresh",
+  "generated_at_utc": "2026-12-21T10:27:21Z",
+  "n_detections": 0,
+  "last_observation_utc": null,
+  "download_status": "empty",
   "used_previous": false,
-  "reason": "Descarga FIRMS correcta",
+  "reason": "Sin detecciones utilizables en la descarga actual; estados: VIIRS_SNPP_NRT=valid_empty, VIIRS_NOAA20_NRT=valid_empty",
   "sources": {
     "VIIRS_SNPP_NRT": {
       "status": "valid_empty",
@@ -12,9 +12,9 @@
       "n": 0
     },
     "VIIRS_NOAA20_NRT": {
-      "status": "ok",
+      "status": "valid_empty",
       "detail": "HTTP 200",
-      "n": 82
+      "n": 0
     }
   }
 }
